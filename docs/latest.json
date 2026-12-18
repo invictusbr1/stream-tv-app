@@ -1,14 +1,14 @@
 {
-    "versionCode":  494,
-    "versionName":  "2.14.7",
-    "apkUrl":  "https://github.com/invictusbr1/stream-tv-atualizacoes/releases/download/v2.14.7/Conecta-TV-Android-2.14.7.apk",
-    "sha256":  "7fc87c7b4c1fab4f72ab2eafb4b4de49ce4363a77982bcb78dd174729d378b96",
-    "bytes":  782099,
-    "notes":  "Anime legendado liga a legenda em portugues sozinho; no navegador (PC e iPhone) os videos abrem em H.264, que funciona em todos; relatorio de falhas mais detalhado.",
+    "versionCode":  496,
+    "versionName":  "2.14.9",
+    "apkUrl":  "https://github.com/invictusbr1/stream-tv-atualizacoes/releases/download/v2.14.9/Conecta-TV-Android-2.14.9.apk",
+    "sha256":  "e982875484ceb9efb9d22a6d7d03569536958b5fdad85c3c4e98de216fe986f7",
+    "bytes":  787116,
+    "notes":  "Assistir na TV acha muito mais TVs (Philips, Samsung, LG e outras), mesmo com VPN ligada. Player mais leve em aparelho fraco.",
     "exeUrl":  "https://github.com/invictusbr1/stream-tv-atualizacoes/releases/download/v2.13.117/Conecta.TV.exe",
     "exeSha256":  "9f1cbee5931e53e469dd488a7b3bfbfca9dd8077681a87ded02bad70ab657f7d",
     "exeBytes":  120134995,
-    "apkTvUrl":  "https://github.com/invictusbr1/stream-tv-atualizacoes/releases/download/v2.14.7/Conecta-TV-TV-2.14.7.apk",
-    "apkTvSha256":  "264c3ffa14bd5483b93fa0ad50a27f811ca5eb66d9238e88f7878f5670983d06",
-    "apkTvBytes":  781729
+    "apkTvUrl":  "https://github.com/invictusbr1/stream-tv-atualizacoes/releases/download/v2.14.9/Conecta-TV-TV-2.14.9.apk",
+    "apkTvSha256":  "90b97b40dc0ff32d7fea597c907f36360094f8ddb3848a88720f458ce46482c3",
+    "apkTvBytes":  786801
 }
