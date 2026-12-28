@@ -1,14 +1,14 @@
 {
-  "versionCode": 499,
-  "versionName": "2.14.12",
-  "apkUrl": "https://github.com/invictusbr1/stream-tv-atualizacoes/releases/download/v2.14.12/Conecta-TV-Android-2.14.12.apk",
-  "sha256": "ad997c5418c5bf71ffd43cb5ba1fdfc5df76c8b59efa07e3d9129793007a81f3",
-  "bytes": 909773,
-  "notes": "Corrigimos o botão Voltar e o retorno à temporada selecionada. No celular, a ficha do filme traz os botões Assistir e Baixar filme, com download manual quando disponível. Atualizamos os ícones das plataformas.",
-  "exeUrl": "https://github.com/invictusbr1/stream-tv-atualizacoes/releases/download/v2.13.117/Conecta.TV.exe",
-  "exeSha256": "9f1cbee5931e53e469dd488a7b3bfbfca9dd8077681a87ded02bad70ab657f7d",
-  "exeBytes": 120134995,
-  "apkTvUrl": "https://github.com/invictusbr1/stream-tv-atualizacoes/releases/download/v2.14.12/Conecta-TV-TV-2.14.12.apk",
-  "apkTvSha256": "6693f5850f54dd9484b318778b02bc77b685cd16ffaebce3e3933232a72d0235",
-  "apkTvBytes": 909448
+    "versionCode":  500,
+    "versionName":  "2.14.13",
+    "apkUrl":  "https://github.com/invictusbr1/stream-tv-atualizacoes/releases/download/v2.14.13/Conecta-TV-Android-2.14.13.apk",
+    "sha256":  "5864e5c83cf3b61861deca391f066d7b76131b2554e498e043bb84466883101f",
+    "bytes":  804336,
+    "notes":  "Corrigimos a ficha do titulo, que deixava aparecer a pagina de tras no rodape da tela.",
+    "exeUrl":  "https://github.com/invictusbr1/stream-tv-atualizacoes/releases/download/v2.13.117/Conecta.TV.exe",
+    "exeSha256":  "9f1cbee5931e53e469dd488a7b3bfbfca9dd8077681a87ded02bad70ab657f7d",
+    "exeBytes":  120134995,
+    "apkTvUrl":  "https://github.com/invictusbr1/stream-tv-atualizacoes/releases/download/v2.14.13/Conecta-TV-TV-2.14.13.apk",
+    "apkTvSha256":  "038e1faad38c73188613fe6e6be2ce9fdb9414ea39ae41a9aed9bf36b572dec1",
+    "apkTvBytes":  804007
 }
