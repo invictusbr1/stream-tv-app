@@ -1,14 +1,14 @@
 {
-    "versionCode":  500,
-    "versionName":  "2.14.13",
-    "apkUrl":  "https://github.com/invictusbr1/stream-tv-atualizacoes/releases/download/v2.14.13/Conecta-TV-Android-2.14.13.apk",
-    "sha256":  "5864e5c83cf3b61861deca391f066d7b76131b2554e498e043bb84466883101f",
-    "bytes":  804336,
-    "notes":  "Corrigimos a ficha do titulo, que deixava aparecer a pagina de tras no rodape da tela.",
+    "versionCode":  501,
+    "versionName":  "2.14.14",
+    "apkUrl":  "https://github.com/invictusbr1/stream-tv-atualizacoes/releases/download/v2.14.14/Conecta-TV-Android-2.14.14.apk",
+    "sha256":  "ae72732d042b84e3904f5bf005f57f4e460b8a4428668b7b4903426f3e51c96e",
+    "bytes":  915558,
+    "notes":  "Pesquisa nova: os titulos aparecem enquanto voce digita e os resultados vem organizados.",
     "exeUrl":  "https://github.com/invictusbr1/stream-tv-atualizacoes/releases/download/v2.13.117/Conecta.TV.exe",
     "exeSha256":  "9f1cbee5931e53e469dd488a7b3bfbfca9dd8077681a87ded02bad70ab657f7d",
     "exeBytes":  120134995,
-    "apkTvUrl":  "https://github.com/invictusbr1/stream-tv-atualizacoes/releases/download/v2.14.13/Conecta-TV-TV-2.14.13.apk",
-    "apkTvSha256":  "038e1faad38c73188613fe6e6be2ce9fdb9414ea39ae41a9aed9bf36b572dec1",
-    "apkTvBytes":  804007
+    "apkTvUrl":  "https://github.com/invictusbr1/stream-tv-atualizacoes/releases/download/v2.14.14/Conecta-TV-TV-2.14.14.apk",
+    "apkTvSha256":  "65e756f3d6b11a5b08c9af7e03460130413138f32b35de88759568124f49cc85",
+    "apkTvBytes":  915225
 }
